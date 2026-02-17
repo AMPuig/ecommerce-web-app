@@ -1,0 +1,23 @@
+/* Container used to control the size and alignment of product images */
+.image-wrapper {
+  height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+/* Ensure product images fit inside the card without distortion */
+.image-wrapper img {
+  max-height: 100%;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+/* Styling for the shop slideshow image */
+#slideshow {
+  max-height: 280px;
+  width: 100%;
+  object-fit: cover;
+  margin-bottom: 20px;
+}
